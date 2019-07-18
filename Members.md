@@ -17,7 +17,7 @@
       <tr>
         <td></td>
         <td>Merge code to master</td>
-        <td>Merge code to master after Student1 has done the merging.</td>
+        <td>Merge code to master</td>
       </tr>
       <tr>
         <td></td>
