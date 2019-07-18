@@ -22,6 +22,6 @@
       <tr>
         <td></td>
         <td>Develop wiki page (<b>Project title</b>)</td>
-        <td>Develop wiki page (<b>member Table</b> and <b>summary</b>)</td>
+        <td>Develop wiki page (<b>Members Table</b> and <b>Summary</b>)</td>
       </tr>
     </table>
